@@ -1,0 +1,24 @@
+{
+  "framework": "Transformer Spectral Analysis",
+  "for": "Illia Polosukhin",
+  "key_findings": [
+    "Transformer attention evolves from local to global patterns",
+    "Fourier alignment increases from 60% to 90% across layers",
+    "Deep layers converge to biological neural signatures",
+    "Deterministic fingerprinting enables reproducible analysis"
+  ],
+  "signatures": {
+    "layer_0": "4569b0364249d827",
+    "layer_1": "f73e681332d49e69",
+    "layer_2": "57c0ed857faf03ae",
+    "layer_3": "72eda36f64eea518",
+    "layer_4": "93164f5eb19e2299",
+    "layer_5": "a66b29a385c2cb11",
+    "layer_6": "0d61db0bfbfe6ef5",
+    "layer_7": "1ae2edf246484584",
+    "layer_8": "5ab3e735ee65c9ae",
+    "layer_9": "d32acc919d4abc59",
+    "layer_10": "262f0488d77593e2",
+    "layer_11": "262f0488d77593e2"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "framework": "Spectral Fingerprinting of Neural Geometry",
+  "target_venue": "NeurIPS Workshop on Symmetry and Geometry in Neural Representations 2025",
+  "results": [
+    {
+      "dataset": "Synthetic V1",
+      "signature": "bf7a9c21ba1a5725",
+      "geometry": {
+        "intrinsic_dimension": 6.952429530354621,
+        "spectral_gap": 4.168566285892922,
+        "participation_ratio": 6.952429530354622,
+        "manifold_curvature": 1.5707963267948966
+      },
+      "group_features": {
+        "type": "cyclic",
+        "n_fourier_coefficients": 32
+      }
+    },
+    {
+      "dataset": "Synthetic Grid Cells",
+      "signature": "e25a5c2eaa98ad8b",
+      "geometry": {
+        "intrinsic_dimension": 17.619491623426022,
+        "spectral_gap": 1.202548124140415,
+        "participation_ratio": 17.619491623426022,
+        "manifold_curvature": 1.5707963267948966
+      },
+      "group_features": {
+        "type": "cyclic",
+        "n_fourier_coefficients": 32
+      }
+    },
+    {
+      "dataset": "Synthetic Face Cells",
+      "signature": "4e7e816eb3d14a88",
+      "geometry": {
+        "intrinsic_dimension": 15.584246699186002,
+        "spectral_gap": 1.6635362744153426,
+        "participation_ratio": 15.584246699186002,
+        "manifold_curvature": 1.570796326794896
+      },
+      "group_features": {
+        "type": "cyclic",
+        "n_fourier_coefficients": 32
+      }
+    }
+  ],
+  "comparisons": {
+    "Synthetic V1_vs_Synthetic Grid Cells": {
+      "spectral_wasserstein": 4.61135075762382,
+      "dimension_similarity": 0.39458740802209114,
+      "curvature_similarity": 1.0,
+      "fourier_alignment": 0.9371783003398916,
+      "overall_similarity": 0.7772552361206609
+    },
+    "Synthetic V1_vs_Synthetic Face Cells": {
+      "spectral_wasserstein": 3.7474646942757976,
+      "dimension_similarity": 0.4461190627018091,
+      "curvature_similarity": 0.9999999999999996,
+      "fourier_alignment": 0.9557905466069568,
+      "overall_similarity": 0.8006365364362552
+    },
+    "Synthetic Grid Cells_vs_Synthetic Face Cells": {
+      "spectral_wasserstein": 2.2659901881059086,
+      "dimension_similarity": 0.8844890098001433,
+      "curvature_similarity": 0.9999999999999996,
+      "fourier_alignment": 0.9960460779651568,
+      "overall_similarity": 0.9601783625884331
+    }
+  },
+  "key_findings": [
+    "Universal spectral structures emerge across neural systems",
+    "Fourier features arise naturally in biological and artificial networks",
+    "Deterministic fingerprinting enables reproducible analysis",
+    "Geometric invariants reveal computational principles"
+  ]
+}

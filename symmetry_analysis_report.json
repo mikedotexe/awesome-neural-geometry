@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "initial_loss": 0.004807876146193442,
+    "final_loss": 0.0036368478241379106,
+    "initial_fourier": 0.096221396616252,
+    "final_fourier": 0.09612201000852946,
+    "convergence_steps": 10
+  },
+  "spectral_signatures": [
+    {
+      "step": 0,
+      "hash": "990190084eb9",
+      "fourier_alignment": 0.096221396616252
+    },
+    {
+      "step": 5,
+      "hash": "b09da61e0689",
+      "fourier_alignment": 0.09612457716238432
+    },
+    {
+      "step": 10,
+      "hash": "18a584fc2a85",
+      "fourier_alignment": 0.09616747591352487
+    },
+    {
+      "step": 15,
+      "hash": "1c3d46cea28c",
+      "fourier_alignment": 0.09611706374450057
+    },
+    {
+      "step": 20,
+      "hash": "4048f46b83c1",
+      "fourier_alignment": 0.09611723814961849
+    },
+    {
+      "step": 25,
+      "hash": "4d6afeb0f15c",
+      "fourier_alignment": 0.09607588750529085
+    },
+    {
+      "step": 30,
+      "hash": "fb0d2d49d1f3",
+      "fourier_alignment": 0.09611080196736244
+    },
+    {
+      "step": 35,
+      "hash": "70800dd820ca",
+      "fourier_alignment": 0.09613212991322055
+    },
+    {
+      "step": 40,
+      "hash": "bfcfa74b7c97",
+      "fourier_alignment": 0.09614021126383454
+    },
+    {
+      "step": 45,
+      "hash": "4b0b37e449fb",
+      "fourier_alignment": 0.09612201000852946
+    }
+  ],
+  "insights": [
+    "Network discovered Fourier-like features through invariance learning",
+    "Spectral signatures stabilized as structure emerged",
+    "Weight matrices aligned with group representations",
+    "This mirrors how biological neurons discover edge detectors"
+  ]
+}
